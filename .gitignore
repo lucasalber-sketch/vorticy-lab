@@ -1,0 +1,26 @@
+# Segredos e ambiente
+.env
+.env.local
+.env.*.local
+
+# Subterrâneo local, modelos e backups pesados
+.vorticy/backups/
+.modelos/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Python / Node
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.next/
+dist/
+build/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
