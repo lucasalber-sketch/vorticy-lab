@@ -40,3 +40,35 @@
   - *Visibilidade do Grafo Interdisciplinar* adapta-se ao modo do Bloco (*recolhido em 2º plano no Modo Prova; expandido no Modo Imersão*).
   - *Escopo de Fontes* selecionável por Bloco: `[Fechado na Minha Base]` vs. `[Enriquecido por Mineração Científica]`.
   - *Densidade Progressiva:* 1º contato enxuto na Camada 1 (80/20) para destravar o avanço; densidade máxima nas Camadas 2 e 3.
+
+---
+
+## ADR-05 — Active Recall Estocástico Ponderado pelo Grafo + Desafios Manuais na Camada 3
+- **Parte:** Retenção ativa de longo prazo e validação de mestria profunda.
+- **Escolha:**
+  1. Unificar o agendador **FSRS (com teto diário anti-bola de neve)** ao modelo de **Active Recall Estocástico**, ponderando a fila por *(a) erro/hesitação/confiança*, *(b) intervalo FSRS* e *(c) centralidade do nó no Grafo Vivo* (protegendo pré-requisitos), serializado em contrato JSON estrito portável entre UI e Obsidian.
+  2. Reservar a **Camada 3 (Mestria)** — protegida por **Trava de Maturidade** — para os **Desafios de Investigação Ativa** (*Pesquisa Cruzada*, *Refutação Teórica/Falseabilidade* e *Tradução Conceitual*), nos quais o estudante redige a síntese manualmente e o motor atua como Auditor Crítico.
+- **Porquê:** Impede que a IA pense no lugar do aluno nos níveis avançados, evita memorização mecânica da ordem de flashcards e blinda os conceitos-alicerce do grafo.
+
+---
+
+## ADR-06 — Estratégia Pragmática de Voz Local (`Kokoro TTS` + `Whisper`, sem Treino Sintético ElevenLabs)
+- **Parte:** Síntese e captura de voz no sistema de estudos.
+- **Escolha:** Utilizar **`Whisper`** (STT local ou Groq gratuito) + **`Kokoro TTS`** (~82M parâmetros, open-source Apache 2.0, baixíssimo consumo de VRAM/CPU) + fallback Web Speech Neural `pt-BR`. Rejeitar no MVP o pipeline de geração paga de dataset sintético via ElevenLabs para fine-tuning local de `XTTS v2` (mantendo inferência zero-shot `XTTS v2` com voz própria apenas como experimento opcional de Fase 4+).
+- **Porquê:** Evita violação de Termos de Serviço da ElevenLabs, mantém custo R$ 0, roda em tempo real na **RTX 2050 (4 GB VRAM)** e impede que o projeto desvie semanas treinando modelos de áudio antes de consolidar o motor de estudos.
+
+---
+
+## ADR-07 — Curadoria *Vault-First*, Modo Slides Escaneáveis e Ponte de Exportação NotebookLM
+- **Parte:** Eficiência de busca, formatos visuais de revisão e interoperabilidade.
+- **Escolha:**
+  1. **Consulta *Vault-First* + Livros-Base:** Consultar primeiro o cérebro consolidado no Obsidian/`.vorticy/` antes de ir à web; ancorar novos blocos prioritariamente em livros/obras canônicas triangulados com papers e filtrados por travas automáticas de admissão.
+  2. **Modo Slides & Pacote NotebookLM:** Gerar slides visuais escaneáveis (sem paredes de texto) a partir de módulos curados e oferecer exportação 1-clique de dossiê formatado para uso complementar no Google NotebookLM (ex.: *Audio Overviews* gratuitos).
+- **Porquê:** Reduz ruído e chamadas desnecessárias na web, acelera revisão visual e soma forças gratuitas externas sem aprisionar dados.
+
+---
+
+## ADR-08 — Governança de Execução de Agentes (Gabarito de Prompts + 5 Travas)
+- **Parte:** Controle de desenvolvimento com o Claude Code.
+- **Escolha:** Instituir o protocolo obrigatório em `docs/protocolo-controle-claude.md` (Gabarito Pré-Envio de 6 itens + 5 Travas de Execução + atualização obrigatória de `ESTADO.md` com paradas `PARE`).
+- **Porquê:** Garante previsibilidade total, escopo estrito por tarefa e preservação da autoria e arquitetura originais (**Vinicius Losi e Lucas**).

@@ -3,9 +3,10 @@
 .env.local
 .env.*.local
 
-# Subterrâneo local, modelos e backups pesados
+# Subterrâneo local, modelos, referências externas e backups pesados
 .vorticy/backups/
 .modelos/
+referencias/pegasus-v2-docs/
 *.sqlite-journal
 *.sqlite-wal
 *.sqlite-shm

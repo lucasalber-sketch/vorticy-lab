@@ -165,3 +165,19 @@ Cerebro-Estudos/                        <-- Pasta portátil única (PC, Nuvem ou
   2. O **Subterrâneo `.vorticy/`** (`SQLite` + `sqlite-vec` ou `LanceDB`) viaja dentro da mesma pasta/pendrive sem precisar de servidor ou Docker, guardando o estoque pesado de fontes mineradas, embeddings gerados na **RTX 2050 (4 GB VRAM)** e a fila de rotina/FSRS.
   3. A **Mesa de Estudo do Vorticy** (`Next.js / React` + `React Flow` + `Sandbox`) lê e grava direto nessa mesma pasta, entregando o que o Obsidian não possui (Barra Fixa de Rodapé, Sessão do Dia, Sandbox Matemático com sliders, Direito Bipartido, Desafio Feynman e Busca Científica).
   4. Na futura **Fase Web/Comunidade**, um adaptador de persistência sincroniza esse mesmo esquema com **`PostgreSQL + pgvector`** (preservando integralmente a Seção 15 do documento Word).
+
+---
+
+## 8. Convergência dos 6 Documentos Complementares (Dezembro/2026 — Upgrades & Filtros)
+
+Triagem arquitetural detalhada em `docs/novos-motores-e-diretrizes-gdocs.md` e `docs/protocolo-controle-claude.md`:
+
+- **Autoria Oficial Consolidada:** Concepção e desenvolvimento pertencem exclusivamente a **Vinicius Losi** e **Lucas** (resolvendo a divergência textual do documento bruto original).
+- **O que entrou como Upgrade Direto ("Mudança para Melhor"):**
+  1. **Desafios de Investigação Ativa na Camada 3 (Síntese Manual + Motor Auditor + Trava de Maturidade):** Desafios de *Pesquisa Interdisciplinar*, *Refutação Teórica (Falseabilidade)* e *Tradução Conceitual*, liberados somente quando o nó atinge maturidade/densidade no grafo e exigindo escrita manual do estudante auditada pelo motor.
+  2. **Active Recall Estocástico Ponderado pelo Grafo + Schema JSON Portável:** Soma ao FSRS (com teto diário) o **peso de centralidade estrutural no grafo** (priorizando pré-requisitos vitais) e sorteio estocástico padronizado em JSON compatível com a UI e o Obsidian.
+  3. **Curadoria Unificada *Vault-First* + Triangulação por Livros-Base:** Consulta primeiro a memória consolidada no Obsidian antes de buscar na web, usa livros canônicos como eixo estrutural, aplica travas automáticas de admissão e reutiliza o cérebro como ativo para produzir artigos, aulas e projetos.
+  4. **Modo Slides Escaneáveis + Pacote 1-Clique para NotebookLM:** Transformação de módulos validados em apresentações visuais sem paredes de texto e exportação otimizada para quem quiser gerar *Audio Overviews* gratuitos no Google NotebookLM.
+  5. **Governança e Controle Cirúrgico sobre o Claude Code:** Adoção do **Gabarito Pré-Envio de Prompts** + **5 Travas Obrigatórias de Execução** (`docs/protocolo-controle-claude.md`).
+- **O que foi Filtrado para Proteger o Foco e o Hardware (`RTX 2050 — 4 GB VRAM`):**
+  - *Módulo de Voz:* Aprovado o uso do **`Kokoro TTS`** (open-source ultraleve, custo R$ 0, tempo real nos 4 GB de VRAM) junto ao `Whisper` para voz local imediata. Descartada do MVP a ideia de *gerar datasets sintéticos pagos na ElevenLabs para fine-tuning de XTTS v2* (evitando violação de Termos de Serviço, custo financeiro e semanas de treino pesado de áudio fora do foco central; inferência zero-shot `XTTS v2` com voz própria fica como experimento opcional futuro na Fase 4+).

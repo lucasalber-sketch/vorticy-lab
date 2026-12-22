@@ -49,7 +49,9 @@
 5. **Barra Fixa de Registro Onipresente (`Entra: Nota rápida em qualquer ponto` → `Sai: Arquivo local + Sync opcional Notion`)**
    - Rodapé fixo na sessão permitindo capturar insights ancorados ao trecho exato de leitura e enviá-los para a pasta escolhida (local e/ou Notion), sempre salvando local primeiro com backup anti-perda.
 6. **Motor de Rotina, Extração Ativa & Telemetria (`Entra: Sessão Diária` → `Sai: Domínio Real & Ajuste de Rota`)**
-   - Ciclo de estudos contínuo, botão *"Iniciar Sessão de Hoje"*, *Modo Dia Ruim (15 min)*, revisão espaçada **FSRS** com teto diário (sem bola de neve), botão de *Gatilho/Dica* (meio-acerto), *Calibração de Confiança* (`Chutei / Dúvida / Certeza`), tag de erro em 1 clique (incluindo `[Cansaço]`), *Desafio Feynman* e telemetria silenciosa de dúvidas/latência para detectar pré-requisitos frágeis.
+   - Ciclo de estudos contínuo, botão *"Iniciar Sessão de Hoje"*, *Modo Dia Ruim (15 min)*, **Active Recall Estocástico** (FSRS com teto diário + peso de centralidade estrutural no Grafo Vivo + contrato JSON portável), botão de *Gatilho/Dica* (meio-acerto), *Calibração de Confiança* (`Chutei / Dúvida / Certeza`), tag de erro em 1 clique (incluindo `[Cansaço]`), *Desafio Feynman*, **Desafios Manuais de Investigação Ativa na Camada 3** (*Pesquisa Cruzada, Refutação Teórica/Falseabilidade e Tradução Conceitual*, protegidos por Trava de Maturidade e avaliados pelo Motor Auditor) e telemetria silenciosa de dúvidas/latência.
+7. **Saídas de Retenção Visual, Voz Local & Produção Autoral (`Entra: Bloco Consolidado` → `Sai: Slides, Áudio Kokoro, Pacote NotebookLM e Conteúdo Autoral`)**
+   - Consulta *Vault-First* (usando o cérebro Obsidian como primeira fonte e ativo para criar artigos, aulas e projetos), geração de **Slides de Estudo Escaneáveis** (zero parede de texto), **Exportador 1-Clique para NotebookLM** e voz local gratuita via **`Kokoro TTS`** + `Whisper` (ver `docs/novos-motores-e-diretrizes-gdocs.md`).
 
 ---
 
