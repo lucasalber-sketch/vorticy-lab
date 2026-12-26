@@ -4,9 +4,12 @@
 
 ---
 
-## 📌 Status Atual (22/12/2026)
+## 📌 Status Atual (26/12/2026)
 - **Autoria Oficial Consolidada:** **Vinicius Losi** e **Lucas**.
-- **Fase Atual:** Ambiente oficial preparado, as **46 páginas originais** + **conversa de concepção** + **6 documentos complementares do Google Docs** já estão 100% triados, filtrados e unificados em Markdown local, com **Protocolo de 5 Travas e Gabarito de Prompts** ativo para o Claude Code.
+- **Fase Atual:** **FASE 1 em andamento.** Lucas escolheu **arquitetura primeiro**, em lotes revisáveis, sem protótipo em paralelo (PARE 1 respondido).
+- **Lote 1 entregue em `docs/arquitetura/` e AUDITADO em `SINCRONIA.md`:** `00-INDICE-GERAL.md` até `04-CEREBRO-OBSIDIAN-CAPTURA-SLIDES-E-NOTEBOOKLM.md` revisados com parecer 10/10 pelo Vorticy (propostas provisórias validadas + 1 ajuste fino em `04` §2 para incluir `**/_exportar/` no `userIgnoreFilters` junto ao Lote 2).
+- **Ponte Viva Bidirecional implantada (`26/12/2026`):** Criados `SINCRONIA.md`, o comando `/sincronizar` (`.claude/commands/sincronizar.md`) e as cópias brutas integrais dos 6 Google Docs em `referencias/gdocs-originais/` para paridade 100% entre os dois agentes.
+- **Próximo passo:** 🛑 Bastar rodar **`/sincronizar`** no Claude Code e dar o OK para iniciar o **Lote 2 (`05`, `06`, `07`)**, já engatilhado em `SINCRONIA.md`.
 - **Repositório Git Remoto Configurado:** `https://github.com/lucasalber-sketch/vorticy-lab.git`
 
 ---
@@ -21,6 +24,7 @@
 | `00-MAPA-DE-PERSPECTIVAS-E-CONFLITOS.md` | União da Perspectiva A + Perspectiva B + Seção 8 (convergência dos 6 Google Docs) e resolução dos 5 conflitos. |
 | `docs/novos-motores-e-diretrizes-gdocs.md` | Especificação filtrada dos novos motores: **Desafios de Investigação Ativa (Camada 3)**, **Active Recall Estocástico (JSON + Grafo)**, **Curadoria *Vault-First***, **Modo Slides + Pacote NotebookLM** e **Voz Local (`Kokoro TTS` + `Whisper`)**. |
 | `docs/estudo.md` | Arquitetura funcional `Entra → Processa → Sai`, degraus de evolução e restrições. |
+| `docs/arquitetura/` | Suíte modular da FASE 1, gerada em lotes. Lote 1 (00–04) entregue para revisão. |
 | `docs/decisoes.md` | Registro formal de decisões arquiteturais (**ADRs 01 a 08**). |
 | `referencias/votsy-planejamento-original.md` | Conversão integral em Markdown das 46 páginas de `votsy-planejamento.md.docx` (694 linhas). |
 | `referencias/mineracao-ciencia-livros-ferramentas.md` | Repertório de neurociência (Huberman, Eslen, PERIO), livros (Adler, *Make It Stick*, Oakley, Kahneman) e ferramentas. |
@@ -73,7 +77,9 @@ Desenvolver em lotes revisáveis (4 a 5 arquivos por tarefa via Gabarito de Prom
   - `16-DIAGNOSTICO-DE-INTERACAO-E-TELEMETRIA-PEDAGOGICA.md`
   - `17-MOTOR-DE-AUTOQUESTIONAMENTO-PRE-SINTESE.md`
 
-> 🛑 **PARE 1:** Aguardar escolha do usuário entre executar a Fase 1 lote a lote ou iniciar a Fase 2 (protótipo prático) em paralelo.
+> 🛑 **PARE 1:** ✅ Respondido — Lucas escolheu executar a **Fase 1 lote a lote**, com revisão ao fim de cada lote, antes de qualquer protótipo.
+>
+> **Progresso:** Lote 1 (00–04) ✅ entregue para revisão · Lote 2 (05–07) ⏳ · Lote 3 (08–11) ⏳ · Lote 4 (12–17) ⏳
 
 ---
 

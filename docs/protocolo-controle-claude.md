@@ -42,16 +42,18 @@ Sempre que iniciar uma tarefa no Claude Code (ou quando o próprio Claude propus
 
 ---
 
-## 3. Ciclo Operacional de Cada Sessão no Claude Code
+## 3. Ciclo Operacional de Cada Sessão no Claude Code (Ponte Viva `SINCRONIA.md`)
 
 ```mermaid
 flowchart LR
-    A["1. Abrir Sessão\nLer CLAUDE.md + ESTADO.md"] --> B["2. Receber/Montar\nGabarito da Tarefa"]
+    A["1. /sincronizar\nLer SINCRONIA.md + ESTADO.md"] --> B["2. Puxar Discussões &\nGabarito da Tarefa"]
     B --> C["3. Checar as 5 Travas\n+ Confirmar com Usuário"]
     C --> D["4. Executar APENAS\nos Arquivos Permitidos"]
-    D --> E["5. Rodar Validação/Teste\n+ Atualizar ESTADO.md"]
+    D --> E["5. Atualizar ESTADO.md +\nRegistrar [CLAUDE -> VORTICY]"]
     E --> F["6. PARE\nRelatar e Aguardar"]
 ```
+
+- **Atalho rápido no Claude Code:** Basta digitar **`/sincronizar`** (comando definido em `.claude/commands/sincronizar.md`) ou pedir *"puxa a sincronia"* sempre que houver uma nova conversa/registro feito no chat do Vorticy (Antigravity).
 
 ---
 

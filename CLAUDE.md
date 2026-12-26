@@ -11,11 +11,12 @@
 Ao iniciar uma sessão nesta pasta, **leia silenciosamente nesta ordem** antes de propor ou executar qualquer ação:
 
 1. **`docs/protocolo-controle-claude.md`** — **LEITURA CRÍTICA:** As **5 Travas Obrigatórias de Execução** e o **Gabarito Pré-Envio de Prompts** que governam todo o seu trabalho aqui.
-2. **`ESTADO.md`** — Onde paramos, diagnóstico de limpeza das 46 páginas e o **Plano Mestre em 4 Fases (com pontos `PARE`)**.
-3. **`00-MAPA-DE-PERSPECTIVAS-E-CONFLITOS.md`** — União completa da **Perspectiva A** (rotina, consistência, barra fixa, Notion, busca científica e Obsidian), **Perspectiva B** (18 seções do documento mestre) e **Seção 8** (convergência dos 6 documentos complementares).
-4. **`docs/novos-motores-e-diretrizes-gdocs.md`** — Especificação consolidada dos **Desafios de Investigação Ativa (Camada 3)**, **Active Recall Estocástico (JSON + Grafo)**, **Curadoria *Vault-First***, **Modo Slides + Pacote NotebookLM** e **Voz Local (`Kokoro TTS` + `Whisper`)**.
-5. **`docs/estudo.md`** e **`docs/decisoes.md`** — Fluxo `Entra → Processa → Sai`, restrições de hardware (`RTX 2050 — 4 GB VRAM`) e ADRs `01` a `08`.
-6. **`referencias/votsy-planejamento-original.md`** e **`referencias/mineracao-ciencia-livros-ferramentas.md`** — Fonte integral em Markdown das 46 páginas originais e dossiê de neurociência/livros/ferramentas *(ignorar `referencias/pegasus-v2-docs/`, que é arquivo histórico de outro projeto)*.
+2. **`SINCRONIA.md`** — **PONTE VIVA COM O VORTICY (ANTIGRAVITY):** Contém todas as discussões recentes entre o Lucas e o Vorticy, os pareceres de auditoria sobre suas entregas anteriores e a próxima tarefa engatilhada. *(Atalho disponível no terminal: `/sincronizar`)*.
+3. **`ESTADO.md`** — Onde paramos, diagnóstico de limpeza das 46 páginas e o **Plano Mestre em 4 Fases (com pontos `PARE`)**.
+4. **`00-MAPA-DE-PERSPECTIVAS-E-CONFLITOS.md`** — União completa da **Perspectiva A** (rotina, consistência, barra fixa, Notion, busca científica e Obsidian), **Perspectiva B** (18 seções do documento mestre) e **Seção 8** (convergência dos 6 documentos complementares).
+5. **`docs/novos-motores-e-diretrizes-gdocs.md`** — Especificação consolidada dos **Desafios de Investigação Ativa (Camada 3)**, **Active Recall Estocástico (JSON + Grafo)**, **Curadoria *Vault-First***, **Modo Slides + Pacote NotebookLM** e **Voz Local (`Kokoro TTS` + `Whisper`)**.
+6. **`docs/estudo.md`** e **`docs/decisoes.md`** — Fluxo `Entra → Processa → Sai`, restrições de hardware (`RTX 2050 — 4 GB VRAM`) e ADRs `01` a `08`.
+7. **`referencias/votsy-planejamento-original.md`**, **`referencias/mineracao-ciencia-livros-ferramentas.md`** e **`referencias/gdocs-originais/`** — Fontes integrais em Markdown das 46 páginas originais, mineração científica e cópia literal dos 6 Google Docs *(ignorar `referencias/pegasus-v2-docs/`, que é arquivo histórico de outro projeto)*.
 
 > **Comportamento obrigatório na 1ª resposta:**
 > Confirme em até 10 linhas que leu a cadeia completa e está operando sob as **5 Travas de Controle** (`docs/protocolo-controle-claude.md`), e **PARE aguardando o comando do usuário**. Jamais instale pacotes, crie código ou edite arquivos antes da tarefa ser aprovada.
@@ -36,4 +37,4 @@ Ao iniciar uma sessão nesta pasta, **leia silenciosamente nesta ordem** antes d
 ---
 
 ## 3. Fechamento Obrigatório de Cada Tarefa
-- Executar apenas o escopo aprovado → Validar critério de pronto → **Atualizar `ESTADO.md`** (e `docs/decisoes.md` se houver nova decisão aprovada) → **PARAR e relatar**.
+- Executar apenas o escopo aprovado → Validar critério de pronto → **Atualizar `ESTADO.md`** → **Registrar resumo curto `[CLAUDE → VORTICY]` no topo do diário em `SINCRONIA.md`** (para o outro agente enxergar o que foi feito e eventuais dúvidas estratégicas) → **PARAR e relatar**.

@@ -25,15 +25,19 @@ O **Vorticy Lab** integra duas frentes complementares em um único sistema de ap
 vorticy-lab/
 ├── README.md                                  # Visão geral e mapa de navegação
 ├── CLAUDE.md                                  # Instrução automática de boot e 5 Travas para o Claude Code
+├── SINCRONIA.md                               # Ponte viva bidirecional (Vorticy ↔ Claude Code)
 ├── ESTADO.md                                  # Handover vivo e Plano Mestre de Execução (Fases 1 a 4)
 ├── 00-MAPA-DE-PERSPECTIVAS-E-CONFLITOS.md     # União das Perspectivas A + B + 6 Docs e conciliações
+├── .claude/commands/sincronizar.md            # Comando /sincronizar para o Claude puxar o contexto novo
 ├── .env.example                               # Modelo seguro de variáveis (sem chaves reais)
 ├── docs/
+│   ├── arquitetura/                           # Suíte modular desenvolvida (00 a 17 — gerada em lotes)
 │   ├── protocolo-controle-claude.md           # As 5 Travas de Execução e Gabarito Pré-Envio de Prompts
 │   ├── novos-motores-e-diretrizes-gdocs.md    # Desafios Camada 3, Active Recall JSON, Slides, Kokoro TTS
 │   ├── estudo.md                              # Arquitetura funcional (Entra → Processa → Sai) e restrições
 │   └── decisoes.md                            # Registro formal de decisões arquiteturais (ADRs 01 a 08)
 ├── referencias/
+│   ├── gdocs-originais/                       # Cópia literal dos 6 Google Docs para paridade offline
 │   ├── votsy-planejamento-original.md         # Conversão integral em Markdown do planejamento de 46 páginas
 │   ├── mineracao-ciencia-livros-ferramentas.md# Dossiê de neurociência, livros fundamentais e ferramentas
 │   └── visao-inicial-conversa.md              # Registro histórico do primeiro mapeamento conceitual
